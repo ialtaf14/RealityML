@@ -40,6 +40,26 @@ Instead of blindly jumping into model training, NovaReality walks you through a 
 
 ---
 
+## Screenshots
+
+| Step 1 — Business Intelligence | Step 2 — Data Quality Engine |
+|:---:|:---:|
+| ![Step 1](screenshots/step1_business_intelligence.png) | ![Step 2](screenshots/step2_data_quality.png) |
+
+| Step 3 — Model Reality Check | Step 4 — Final Report |
+|:---:|:---:|
+| ![Step 3](screenshots/step3_model_reality.png) | ![Step 4](screenshots/step4_final_report.png) |
+
+<div align="center">
+
+**Step 5 — Synthetic Dataset Generator**
+
+![Step 5](screenshots/step5_dataset_generator.png)
+
+</div>
+
+---
+
 ## 5-Step Pipeline
 
 ```
