@@ -1,0 +1,34 @@
+# ============================================================
+#  NovaReality — AI Feasibility & Model Reality Suite
+#  Python 3.12+  |  Streamlit 1.61+  |  Altair 6.x (Vega-Lite v6)
+# ============================================================
+
+# --- Core UI & API Framework ---
+streamlit==1.61.1
+fastapi==0.141.1
+uvicorn==0.52.3
+
+# --- Data Science & ML ---
+pandas==3.0.5
+numpy==2.5.2
+scikit-learn==1.9.0
+shap==0.52.0
+
+# --- Charting ---
+altair==6.2.2
+
+# --- Data Validation ---
+pydantic==2.13.4
+pydantic-settings==2.15.0
+
+# --- PDF Report Generation ---
+fpdf2==2.8.8
+
+# --- Image & Asset Handling ---
+pillow==12.3.0
+
+# --- HTTP Utilities ---
+requests==2.34.2
+
+# --- Optional: Excel file upload support ---
+openpyxl>=3.1.0
