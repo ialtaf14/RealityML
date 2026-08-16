@@ -10,7 +10,11 @@ font = "sans serif"
 headless = true
 enableCORS = false
 enableXsrfProtection = false
+maxUploadSize = 200
 
 [client]
-showErrorDetails = true
-toolbarMode = "auto"
+showErrorDetails = false
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
