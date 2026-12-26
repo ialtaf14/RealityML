@@ -162,7 +162,7 @@ NovaReality/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/NovaReality.git
+   git clone https://github.com/ialtaf14/NovaReality.git
    cd NovaReality
    ```
 
